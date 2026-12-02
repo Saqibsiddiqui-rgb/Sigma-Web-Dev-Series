@@ -1,0 +1,5 @@
+Attributes ofr video tag:-
+    controls - give control to the user he will stop, play and forward the video/mp4
+    loop - is worked when the video is complete it's play the video again and again
+    muted - if you dont want to hear the background voice of the video so you can add the muted attribute in your element
+    poster - 
