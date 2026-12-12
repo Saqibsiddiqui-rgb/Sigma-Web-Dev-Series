@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css specificity & cascade</title>
+    <style>
+        h1{
+            color: aqua;
+        }
+        h1.yellow{
+            color: yellow;
+        }
+        /* #heading{
+            color:chartreuse;
+        } */
+        .red{
+            color: red !important;
+        }
+        .purple{
+            color: purple;
+        }
+        [data-s=a] {
+            color: chocolate;
+        }
+        
+    </style>
+</head>
+<body>
+    <div>
+        <h1 class="yellow red purple" id="heading" data-s="a" style="color: darkgreen;">Hello, I'm Saqib Ahmed Siddiqui</h1>
+    </div>
+</body>
+</html>
