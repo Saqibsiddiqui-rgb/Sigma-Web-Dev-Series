@@ -1,20 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exercise</title>
     <style>
-        #uniquePara{
+       p{
+            background-color: blue;
+            color: white;
+       }
+       div p:first-child{
             background-color: yellow;
             color: red;
-        }
-        .commonpara{
-            background-color: blue;
-            color: red;
-        }
+       }
     </style>
 </head>
+
 <body>
     <!-- Task -->
     <!-- Write html and css code to style a paragraph inside a div which contains five other paragraphs. 
@@ -23,11 +25,21 @@
     The Html is written below for your refrence. -->
 
     <div>
-        <p id="uniquePara">This is a Unique paragraph</p>
-        <p class="commonpara">This is an common paragraphs</p>
-        <p class="commonpara">This is an common paragraphs</p>
-        <p class="commonpara">This is an common paragraphs</p>
-        <p class="commonpara">This is an common paragraphs</p>
+        <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nihil fugit ut inventore, omnis, repellat itaque
+            facere magni fuga est non perspiciatis atque, mollitia excepturi ex. Nostrum, nulla reiciendis.
+        </p>
+        <p>I am another para</p>
+        <p>I am also another para</p>
+    </div>
+    <div>
+        <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nihil fugit ut inventore, omnis, repellat itaque
+            facere magni fuga est non perspiciatis atque, mollitia excepturi ex. Nostrum, nulla reiciendis.
+        </p>
+        <p>I am another para</p>
+        <p>I am also another para</p>
     </div>
 </body>
-</html>         
+
+</html>
