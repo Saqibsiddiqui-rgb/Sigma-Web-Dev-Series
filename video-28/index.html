@@ -11,40 +11,48 @@
             padding: 0;
             box-sizing: border-box;
         }
-
         .box1 {
             background-color: aqua;
+            top: 10px;
+            position: sticky;
         }
-
         .box2 {
             background-color: azure;
+            top: 34px;
+            left: 134px;
         }
-
         .box3 {
             background-color: antiquewhite;
         }
-
         .box4 {
             background-color: purple;
         }
-
-
-
         .box {
-            border: 2px solid;
             height: 133px;
             width: 80vw;
             padding: 3px;
             margin: 3px;
+            border: 2px solid;
         }
+        .parent{
+            padding: 43px;
+            margin: 43px;
+            height: 9000px;
+            border: 3px solid;
+            position: absolute;
+        }
+
     </style>
 </head>
 
 <body>
-    <div class="box box1"></div>
-    <div class="box box2"></div>
-    <div class="box box3"></div>
-    <div class="box box4"></div>
+    <div class="parent">
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+        <div class="box box4"></div>
+    </div>
+
 </body>
 
 </html>
