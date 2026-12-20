@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Variables</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root{
+            --primary-color: rgba(74, 74, 246, 0.871);
+            --secondary-color: rgba(63, 109, 234, 0.449); 
+        }
+
+        .nav{
+            background-color: var(--primary-color, green);
+        }
+
+        ul{
+            display: flex;
+        }
+
+        ul li{
+            list-style: none;
+            padding: 34px;
+        }
+
+        .container{
+            background-color: var(--secondary-color, rgb(10, 214, 91));
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+
+
+    <div class="container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo harum vero recusandae eos voluptatibus sequi quas ab est aut, praesentium totam, tenetur excepturi provident a quae error facere iste odio dolor similique esse. Quod exercitationem debitis, impedit vel iure maiores modi quaerat recusandae? Cumque, sequi!</p>
+    </div>
+
+</body>
+</html>
